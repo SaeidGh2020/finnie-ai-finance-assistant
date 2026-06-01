@@ -1,0 +1,152 @@
+/* Custom dashboard styling for the Streamlit finance assistant UI.
+   These rules control sidebar navigation, titles, buttons, and the green input theme. */
+
+/* Reduce extra top padding inside the sidebar container. */
+[data-testid="stSidebar"] .block-container {
+    padding-top: 0.4rem;
+}
+
+/* Keep the main content centered with a readable max width. */
+.block-container {
+    padding-top: 4rem;
+    max-width: 1200px;
+}
+
+/* Large hero title shown at the top of the app. */
+.main-title {
+    font-size: 52px;
+    font-weight: 800;
+    margin-bottom: 50px;
+}
+
+/* Soft gray subtitle under the main title. */
+.subtitle {
+    color: #A0A0A0;
+    font-size: 18px;
+    margin-bottom: 150px;
+}
+
+/* Section headings used on Chat, Portfolio, Market, and Goals pages. */
+.section-title {
+    font-size: 28px;
+    font-weight: 750;
+    margin-bottom: 0px;
+}
+
+/* Sidebar menu buttons should look like simple text links, not boxed buttons. */
+div[data-testid="stSidebar"] button {
+    width: 100%;
+    text-align: left;
+    background: transparent !important;
+    color: #A0A0A0 !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    padding: 10px 12px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* Highlight sidebar buttons on hover with the app's green accent color. */
+div[data-testid="stSidebar"] button:hover {
+    background-color: rgba(52, 211, 153, 0.12) !important;
+    color: #34D399 !important;
+    border-radius: 8px;
+}
+
+/* Style for the currently selected sidebar page item. */
+.active-menu {
+    background-color: rgba(52, 211, 153, 0.15);
+    color: #34D399;
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+/* Label above the example question pills on each page. */
+.example-title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-top: 18px;
+    margin-bottom: 10px;
+}
+
+/* Green border around single-line text inputs when they appear in the UI. */
+div[data-testid="stTextInput"] {
+    border: 2px solid #22C55E !important;
+    border-radius: 6px !important;
+}
+
+/* Shared button sizing for Send and Clear actions. */
+div.stButton > button {
+    border-radius: 6px !important;
+    font-weight: 400;
+    height: 40px;
+    width: 120px;
+    
+}
+
+/* Primary Send button uses the main green brand color. */
+button[kind="primary"] {
+    background-color: #22C55E !important;
+    color: white !important;
+    border: 2px solid #22C55E !important;
+}
+
+/* Slightly darker green when the user hovers over the primary button. */
+button[kind="primary"]:hover {
+    background-color: #16A34A !important;
+    color: white !important;
+    border: 2px solid #16A34A !important;
+}
+
+/* Match input wrapper borders to the same green theme. */
+div[data-baseweb="input"] {
+    border: 2px solid #22C55E !important;
+    box-shadow: none !important;
+}
+
+/* Keep the focused input border green without extra browser glow. */
+div[data-baseweb="input"]:focus-within {
+    border: 2px solid #22C55E !important;
+    box-shadow: 0 0 0 1px #22C55E !important;
+}
+
+div[data-baseweb="input"] input:focus {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+/* Main question text area styling for dark background and green border. */
+div[data-testid="stTextArea"] textarea {
+    background-color: #1E1E1E !important;
+    color: white !important;
+    border: 2px solid #22C55E !important;
+    border-radius: 6px !important;
+   
+}
+
+/* Focus state for the large question text area. */
+div[data-testid="stTextArea"] textarea:focus {
+    border: 2px solid #22C55E !important;
+    box-shadow: 0 0 0 1px #22C55E !important;
+}
+
+/* Layout helper for older example-button rows if we use custom HTML later. */
+.example-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.example-row button {
+    white-space: nowrap !important;
+}
+
+/* Optional spacing tweak for the portfolio text area.
+div[data-testid="stTextArea"] {
+    margin-top: -20px !important;
+} */

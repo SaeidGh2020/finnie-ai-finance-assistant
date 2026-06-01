@@ -1,0 +1,18 @@
+{
+  "description": "Simple sample portfolio for demo and manual testing.",
+  "total_amount": 10000,
+  "holdings": [
+    {
+      "asset": "Apple",
+      "ticker": "AAPL",
+      "allocation_percent": 50
+    },
+    {
+      "asset": "Tesla",
+      "ticker": "TSLA",
+      "allocation_percent": 50
+    }
+  ],
+  "example_prompt": "My portfolio is 50% Apple and 50% Tesla with $10,000. Analyze my allocation and risk."
+}
+
